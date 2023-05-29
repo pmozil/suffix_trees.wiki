@@ -1,5 +1,3 @@
-# The rooted tree
-
 ## The tree
 
 In graph theory, a tree is a connected acyclic undirected graph. More formally, a tree is a

@@ -8,3 +8,4 @@ This is the wiki for our discrete maths project - preffix tree and its applicati
 - [[Basic tree lore]]
 - [[The prefix tree]]
 - [[The suffix tree]]
+- [[UI]]
