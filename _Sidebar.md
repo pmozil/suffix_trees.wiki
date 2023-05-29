@@ -1,5 +1,5 @@
-- [Home](Home.md)
-- [Introduciton](Introduction.md)
-- [Basic-tree-lore](Basic-tree-lore.md)
-- [The-prefix-tree](The-prefix-tree.md)
-- [The-suffix-tree](The-suffix-tree.md)
+- [[Home]]
+- [[Introduction]]
+- [[Basic tree lore]]
+- [[The prefix tree]]
+- [[The suffix tree]]
