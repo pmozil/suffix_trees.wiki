@@ -4,7 +4,7 @@ The UI created by us presents two fields:
 - one to input text
 - one to input search query
 
-![Image]()
+![ui](ui.gif)
 
 When writing text, a popup with autocomplete suggestions will appear
 
