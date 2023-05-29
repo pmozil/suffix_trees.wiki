@@ -33,4 +33,4 @@ hierarchical structures and organizing data. They are utilized in various algori
 data structures, such as binary trees, B-trees, and decision trees, to efficiently store,
 search, and manipulate data.
 
-**Now that we've defined what a rooted tree is, let's move on to the prefix trie**
+**Now that we've defined what a rooted tree is, let's move on to the [[the-prefix-tree]]**
